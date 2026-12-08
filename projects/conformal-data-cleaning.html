@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Conformal Data Cleaning — Samuel Haileselassie project case study." />
+    <title>Conformal Data Cleaning — Samuel Haileselassie</title>
+    <script data-goatcounter="https://samuelth47.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../styles-overrides.css" />
+    <link rel="stylesheet" href="project-pages.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="../index.html#top">SH<span>.</span></a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#education">Education</a>
+          <a href="../index.html#projects">Projects</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main class="project-page">
+        <a class="back-link" href="../index.html#projects">← Back to projects</a>
+        <p class="eyebrow">Project case study · 02</p>
+        <h1>Conformal Data Cleaning</h1>
+        <p class="project-lede">An uncertainty-aware machine-learning approach to identifying and repairing unreliable values in tabular datasets.</p>
+
+        <div class="project-page-meta">
+          <span>Python</span>
+          <span>Conformal prediction</span>
+          <span>Tabular data</span>
+          <span>Data quality</span>
+          <span>Model evaluation</span>
+        </div>
+
+        <section class="project-block">
+          <h2>The problem</h2>
+          <p>Data errors can quietly reduce the quality of downstream machine-learning models. Manual rules are difficult to generalize across datasets, while automated cleaning needs a principled way to distinguish suspicious values from legitimate variation.</p>
+        </section>
+
+        <section class="project-block">
+          <h2>What I explored</h2>
+          <p>Explored a conformal-prediction-based cleaning workflow that uses calibrated uncertainty to flag potentially unreliable cells and guide imputation. The project focuses on making data-quality decisions more systematic and less dependent on hand-written heuristics.</p>
+        </section>
+
+        <section class="project-block">
+          <h2>Evaluation</h2>
+          <p>Compared cleaned data with corrupted and baseline versions, then examined how the cleaning process affected downstream predictive performance. This connects data preparation decisions to the behavior of the final machine-learning task.</p>
+        </section>
+
+        <section class="project-block">
+          <h2>What it shows</h2>
+          <p>Applied AI research, uncertainty quantification, tabular-data reasoning, experiment design, and an interest in building machine-learning systems that can communicate confidence instead of treating every prediction as equally reliable.</p>
+        </section>
+
+        <div class="project-actions">
+          <a class="button button-primary" href="https://github.com/samuelth47/Conformal-Data-Cleaning" target="_blank" rel="noreferrer" data-goatcounter-click="conformal-data-cleaning-source">View source ↗</a>
+          <a class="text-link" href="../index.html#contact">Get in touch ↗</a>
+        </div>
+      </main>
+
+      <footer class="site-footer"><span>© <span id="year"></span> Samuel Haileselassie</span></footer>
+    </div>
+    <script src="../script.js"></script>
+  </body>
+</html>
